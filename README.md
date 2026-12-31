@@ -11,7 +11,7 @@ license: mit
 
 # TumorDetect AI
 
-**Developed by:** Ghulam Awais **Supervised by:** Sir Mohsin Abbas
+**Developed by:** Ghulam Awais **Supervised by:** Sir Muzammil Ur Rehman
 
 ## Live Demo
 
