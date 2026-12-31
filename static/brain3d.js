@@ -1,5 +1,5 @@
 // TumorDetect AI - 3D Brain Background
-// Uses Three.js to render a rotating 3D brain-like mesh
+// Uses Three.js to render a rotating 3D brain-like mes
 
 (function () {
   const canvas = document.getElementById('brainCanvas');
