@@ -25,11 +25,17 @@
  
 | # | Name | Role |
 |---|------|----------|------|
+
 | 1 | Ghulam Awais | Group Leader |
+
 | 2 | Nauman Haider | Group Member |
+
 | 3 | Shahzaib Afzal | Group Member |
+
 | 4 | Ali Ahmad | Group Member |
+
 | 5 | M. Ahmad | Group Member |
+
 | 6 | Syed Zain | Group Member |
  
 ---
