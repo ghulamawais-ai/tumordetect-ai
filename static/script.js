@@ -1,8 +1,8 @@
 // TumorDetect AI - Final Stable Script (WITH SEGMENTATION + MEASUREMENTS)
 
-// -------------------------------------------------
+// ------------------------------------------------
 // ELEMENT REFERENCES
-// -------------------------------------------------
+// ------------------------------------------------
 const uploadBox = document.getElementById("uploadArea");
 const fileInput = document.getElementById("fileInput");
 const errorText = document.getElementById("errorText");
